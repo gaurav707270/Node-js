@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 
-// import authRoute from "./routes/auth-route.js";
+import authRoute from "./routes/auth-route.js";
 import bookRoute from "./routes/book-route.js";
 import cartRoute from "./routes/cart-route.js";
 import orderRoute from "./routes/order-route.js";
